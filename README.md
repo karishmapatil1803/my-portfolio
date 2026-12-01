@@ -10,7 +10,7 @@ Motivated MCA student and Full-Stack & Applied AI Developer building responsive 
 - **Period Tracker & Auth Web App:** Cycle tracking web application with authentication workflows and local persistence (`HTML5`, `CSS3`, `JavaScript`)
 - **Personal Portfolio Website:** Responsive developer portfolio built with `HTML5`, `Tailwind CSS`, and `JavaScript`
 - **Sakhi Shield (Upcoming):** Emergency women safety platform focused on real-time distress response, live location tracking, and incident logging[cite: 5]
-- **AegisTrace AI (Upcoming R&D):** 3-agent incident root-cause and policy audit system (`Triage`, `Causal/Policy Investigator`, and `Audit Reporter` agents with GraphRAG & MCP architecture)[cite: 5]
+- **AegisTrace AI (Upcoming R&D):** 3-agent incident root-cause and policy audit system (`Triage`, `Causal/Policy Investigator`, and `Audit Reporter` agents with GraphRAG & MCP architecture)
 
 ## Skills & Certifications
 - **Tech:** Java, C, HTML5, CSS3, JavaScript, MySQL, Python (Basics)
