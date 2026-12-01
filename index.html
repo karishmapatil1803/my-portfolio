@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaveri Patil | Full-Stack & Applied AI Developer Portfolio</title>
+  
+  <!-- Fonts & Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              100: '#FAF3E0',
+              200: '#F3E5AB',
+              300: '#E5C158',
+              400: '#D4AF37',
+              500: '#C5A059',
+              600: '#B28728',
+              700: '#8C6718',
+              800: '#5C430E',
+              900: '#332406'
+            },
+            cream: {
+              50: '#FFFFFF',
+              100: '#FFFDF9',
+              200: '#F7F3E9',
+              300: '#EFE6D5',
+              400: '#E2D5BC'
+            },
+            charcoal: {
+              800: '#1F1A10',
+              900: '#14110A'
+            }
+          },
+          fontFamily: {
+            serif: ['Cinzel', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Luxury Styling */
+    body {
+      background: linear-gradient(135deg, #FFFDF9 0%, #F7F3E9 50%, #EFE6D5 100%);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #2B2518;
+      overflow-x: hidden;
+    }
+
+    .font-serif-title {
+      font-family: 'Cinzel', serif;
+    }
+
+    /* Glowing Profile Ring Animation */
+    @keyframes goldPulse {
+      0% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.4), inset 0 0 15px rgba(212, 175, 55, 0.3); }
+      50% { box-shadow: 0 0 35px rgba(212, 175, 55, 0.8), inset 0 0 25px rgba(212, 175, 55, 0.5); }
+      100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.4), inset 0 0 15px rgba(212, 175, 55, 0.3); }
+    }
+
+    .gold-avatar-ring {
+      animation: goldPulse 4s infinite ease-in-out;
+      border: 3px solid rgba(212, 175, 55, 0.8);
+    }
+
+    /* Glassmorphism Cards */
+    .gold-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      box-shadow: 0 10px 30px rgba(180, 150, 80, 0.08);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .gold-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212, 175, 55, 0.6);
+      box-shadow: 0 15px 35px rgba(212, 175, 55, 0.18);
+    }
+
+    .dark-gold-card {
+      background: rgba(26, 21, 13, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      transition: all 0.3s ease;
+    }
+
+    .dark-gold-card:hover {
+      border-color: rgba(212, 175, 55, 0.8);
+      box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
+    }
+
+    /* Smooth Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Gradient Text */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #B28728 0%, #D4AF37 50%, #8C6718 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="min-h-screen text-gray-800">
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gold-400/20 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center space-x-3 group">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 via-gold-400 to-gold-200 flex items-center justify-center font-serif text-white font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+          KP
+        </div>
+        <span class="font-serif-title text-xl font-bold tracking-wider text-charcoal-800 group-hover:text-gold-600 transition-colors">
+          KAVERI PATIL
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center space-x-8 font-medium text-sm text-gray-700">
+        <a href="#home" class="hover:text-gold-600 transition-colors">Home</a>
+        <a href="#projects" class="hover:text-gold-600 transition-colors">Projects</a>
+        <a href="#rd-projects" class="hover:text-gold-600 transition-colors">Upcoming R&D</a>
+        <a href="#skills-awards" class="hover:text-gold-600 transition-colors">Skills & Awards</a>
+        <a href="#contact" class="hover:text-gold-600 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden md:flex items-center space-x-3">
+        <a href="my resume.pdf (1).pdf" download target="_blank" class="px-4 py-2 rounded-full border border-gold-500/50 bg-gold-100/60 text-gold-900 font-semibold text-xs hover:bg-gold-200 transition-all flex items-center gap-1.5 shadow-sm">
+          <i class="fa-solid fa-download text-gold-600"></i> Download Resume
+        </a>
+        <a href="mailto:karishmapatil1803@gmail.com" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-600 to-gold-400 text-white font-semibold text-sm shadow-md hover:opacity-90 transition-all flex items-center gap-2">
+          <i class="fa-solid me-1 fa-paper-plane"></i> Hire Me
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-gray-800 focus:outline-none text-2xl">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream-100 border-b border-gold-400/20 px-6 py-4 space-y-3 font-medium">
+      <a href="#home" class="block hover:text-gold-600">Home</a>
+      <a href="#projects" class="block hover:text-gold-600">Projects</a>
+      <a href="#rd-projects" class="block hover:text-gold-600">Upcoming R&D</a>
+      <a href="#skills-awards" class="block hover:text-gold-600">Skills & Awards</a>
+      <a href="#contact" class="block hover:text-gold-600">Contact</a>
+      <a href="my resume.pdf (1).pdf" download target="_blank" class="block text-gold-700 font-bold hover:text-gold-600">
+        <i class="fa-solid fa-download me-1"></i> Download Resume
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      
+      <!-- Profile Avatar with Glowing Ring (Direct Photo Embed) -->
+      <div class="relative w-48 h-48 sm:w-56 sm:h-56 mx-auto mb-8">
+        <div class="w-full h-full rounded-full p-2 gold-avatar-ring bg-cream-100 flex items-center justify-center overflow-hidden shadow-2xl">
+          <img 
+            src="WhatsApp Image 2026-10-27 at 11.36.02.jpeg" 
+            alt="Kaveri Patil" 
+            onerror="this.src='https://placehold.co/400x400/1A150D/D4AF37?text=Kaveri+Patil'" 
+            class="w-full h-full object-cover object-top rounded-full transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+      </div>
+
+      <!-- Intro Badges -->
+      <div class="inline-flex flex-wrap items-center justify-center gap-3 mb-6">
+        <span class="px-4 py-1.5 rounded-full bg-gold-100 border border-gold-300 text-gold-800 font-semibold text-xs tracking-wide uppercase flex items-center gap-2">
+          <i class="fa-solid fa-graduation-cap text-gold-600"></i> masters in computer applications(MCA) (Fresher)
+        </span>
+        <span class="px-4 py-1.5 rounded-full bg-gold-100 border border-gold-300 text-gold-800 font-semibold text-xs tracking-wide uppercase flex items-center gap-2">
+          <i class="fa-solid fa-briefcase text-gold-600"></i> Work Location: Pune, mumbai, nashik, | Current: Jalgaon
+        </span>
+      </div>
+
+      <!-- Headlines -->
+      <h2 class="text-sm font-bold tracking-widest text-gold-700 uppercase mb-2">Hello, I'm</h2>
+      <h1 class="text-4xl sm:text-6xl font-extrabold font-serif-title tracking-tight text-charcoal-800 mb-4">
+        Kaveri Patil
+      </h1>
+      <h3 class="text-xl sm:text-2xl font-medium gold-gradient-text mb-6">
+        Full-Stack & Applied AI Developer | Masters in Computer Applications
+      </h3>
+
+      <!-- Bio -->
+      <p class="max-w-2xl mx-auto text-gray-600 text-base sm:text-lg leading-relaxed mb-10">
+       "Motivated MCA (Master of Computer Applications) student and Full-Stack & Applied AI Developer with a solid foundation in full-stack web engineering, databases, and applied AI workflows. Adept at creating user-friendly web apps, AI verification tools, and tracking systems. Eager to apply problem-solving abilities, AI development skills, and programming expertise in a dynamic IT environment."
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#projects" class="px-7 py-3.5 rounded-full bg-charcoal-800 text-gold-300 font-semibold text-sm hover:bg-black hover:text-gold-200 transition-all shadow-lg flex items-center gap-2">
+          <i class="fa-solid fa-folder-open"></i> Explore My Work
+        </a>
+        <a href="my resume.pdf (1).pdf" download target="_blank" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-600 to-gold-400 text-white font-semibold text-sm hover:opacity-90 transition-all shadow-lg flex items-center gap-2">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </a>
+        <a href="#contact" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold-400 text-gold-800 font-semibold text-sm hover:bg-gold-50 transition-all shadow-md flex items-center gap-2">
+          <i class="fa-solid fa-envelope"></i> Contact Me
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Quick Nav Tabs Banner -->
+  <div class="max-w-4xl mx-auto px-4 mb-16">
+    <div class="gold-card rounded-2xl p-2 sm:p-3 flex flex-wrap justify-around items-center gap-2 border border-gold-300/40 text-center">
+      <a href="#projects" class="flex-1 min-w-[130px] py-2.5 px-3 rounded-xl hover:bg-gold-100/60 font-semibold text-xs sm:text-sm text-charcoal-800 flex items-center justify-center gap-2 transition-all">
+        <i class="fa-solid fa-diagram-project text-gold-600"></i> Projects
+      </a>
+      <div class="hidden sm:block w-[1px] h-6 bg-gold-300/40"></div>
+      <a href="#rd-projects" class="flex-1 min-w-[130px] py-2.5 px-3 rounded-xl hover:bg-gold-100/60 font-semibold text-xs sm:text-sm text-charcoal-800 flex items-center justify-center gap-2 transition-all">
+        <i class="fa-solid fa-clock-rotate-left text-gold-600"></i> Upcoming & R&D
+      </a>
+      <div class="hidden sm:block w-[1px] h-6 bg-gold-300/40"></div>
+      <a href="#skills-awards" class="flex-1 min-w-[130px] py-2.5 px-3 rounded-xl hover:bg-gold-100/60 font-semibold text-xs sm:text-sm text-charcoal-800 flex items-center justify-center gap-2 transition-all">
+        <i class="fa-solid fa-award text-gold-600"></i> Skills & Awards
+      </a>
+      <div class="hidden sm:block w-[1px] h-6 bg-gold-300/40"></div>
+      <a href="my resume.pdf (1).pdf" download target="_blank" class="flex-1 min-w-[130px] py-2.5 px-3 rounded-xl hover:bg-gold-100/60 font-semibold text-xs sm:text-sm text-gold-700 flex items-center justify-center gap-2 transition-all">
+        <i class="fa-solid fa-download text-gold-600"></i> Download Resume
+      </a>
+    </div>
+  </div>
+
+  <!-- Section Header Component -->
+  <div id="projects" class="pt-10"></div>
+  <div class="text-center max-w-3xl mx-auto px-4 mb-14">
+    <div class="flex items-center justify-center gap-3 mb-2">
+      <div class="h-[1px] w-12 bg-gold-400"></div>
+      <span class="font-serif-title uppercase text-gold-700 tracking-widest text-xs font-bold">Featured Work</span>
+      <div class="h-[1px] w-12 bg-gold-400"></div>
+    </div>
+    <h2 class="text-3xl sm:text-4xl font-extrabold font-serif-title text-charcoal-800">Production & Deployed Projects</h2>
+    <p class="text-gray-600 text-sm mt-2">Real-world AI research, scalable backend implementations, and web solutions.</p>
+  </div>
+
+  <!-- Main Projects Showcase -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- PROJECT 1: Satya Neet (Exact Format requested) -->
+      <div class="dark-gold-card rounded-3xl p-6 sm:p-8 text-white flex flex-col justify-between relative overflow-hidden group">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/10 rounded-full blur-2xl group-hover:bg-gold-500/20 transition-all"></div>
+        
+        <div>
+          <!-- Header Tag -->
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-bold uppercase tracking-wider">
+              Aavishkar 2026 R&D
+            </span>
+            <span class="text-xs text-gray-400 flex items-center gap-1">
+              <i class="fa-solid fa-shield-halved text-gold-400"></i> AI Verification Model
+            </span>
+          </div>
+
+          <!-- Title -->
+          <h3 class="text-2xl font-bold font-serif-title text-gold-200 mb-2 leading-tight">
+            Satya Neet: Autonomous AI Fact-Verification & Research Model
+          </h3>
+
+          <!-- Live Link -->
+          <div class="mb-5">
+            <a href="https://satya-net-project.onrender.com" target="_blank" class="inline-flex items-center gap-2 text-xs font-medium text-gold-400 hover:text-gold-200 transition-colors bg-gold-950/60 px-3 py-1.5 rounded-lg border border-gold-700/50">
+              <i class="fa-solid fa-globe"></i> Live Demo: https://satya-net-project.onrender.com <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+          </div>
+
+          <!-- Details List -->
+          <div class="space-y-3 text-xs sm:text-sm text-gray-300 leading-relaxed">
+            <p>
+              <strong class="text-gold-300">Tech Stack:</strong> Python, FastAPI, Vector Embeddings, Gemini 3.6 Flash, Git, Deployment Tools.
+            </p>
+            <p>
+              <strong class="text-gold-300">Overview:</strong> High-performance research intelligence system focused on automated credibility scoring, rigorous pipeline validation, and stable production deployment.
+            </p>
+            <p>
+              <strong class="text-gold-300">Implementation:</strong> Conducted rigorous system testing for distributed RAG pipelines, optimized zero-latency verification loops for seamless execution, and managed robust deployment workflows ensuring reliable real-time model performance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tech Stack Tags Footer -->
+        <div class="mt-8 pt-4 border-t border-gold-500/20 flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">Python</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">FastAPI</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">Vector Embeddings</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">Gemini 3.6 Flash</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">Git & Deployment</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 2: Period Tracker & Authentication Web Application -->
+      <div class="gold-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-pink-100 border border-pink-300 text-pink-700 text-xs font-bold uppercase tracking-wider">
+              Full Stack Web App
+            </span>
+            <span class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-solid fa-lock text-gold-600"></i> With Auth System
+            </span>
+          </div>
+
+          <h3 class="text-2xl font-bold font-serif-title text-charcoal-800 mb-2 leading-tight">
+            Period Tracker Web Application & Authentication System
+          </h3>
+
+          <div class="mb-5">
+            <a href="https://cycleglow-app.netlify.app" target="_blank" class="inline-flex items-center gap-2 text-xs font-medium text-gold-700 hover:text-gold-900 transition-colors bg-cream-200 px-3 py-1.5 rounded-lg border border-gold-300/50">
+              <i class="fa-solid fa-globe"></i> Live Demo: https://cycleglow-app.netlify.app <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+          </div>
+
+          <div class="space-y-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p>
+              <strong class="text-gold-700">Tech Stack:</strong> HTML5, CSS3, JavaScript (ES6+), Authentication Workflows, LocalStorage Persistence.
+            </p>
+            <p>
+              <strong class="text-gold-700">Overview:</strong> A user-centric, responsive web application developed to track menstrual cycles, period dates, and upcoming predictions while featuring secure user login and data privacy options.
+            </p>
+            <p>
+              <strong class="text-gold-700">Implementation:</strong> Created intuitive cycle calculations, responsive user interfaces, modal login workflows, persistent tracking data modules, and calendar visualizers.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-gold-300/40 flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">HTML5</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">CSS3</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">JavaScript</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Auth Modules</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 3: Personal Portfolio Website -->
+      <div class="gold-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold-100 border border-gold-300 text-gold-800 text-xs font-bold uppercase tracking-wider">
+              Web Development
+            </span>
+            <span class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-solid fa-layer-group text-gold-600"></i> Showcase UI
+            </span>
+          </div>
+
+          <h3 class="text-2xl font-bold font-serif-title text-charcoal-800 mb-2 leading-tight">
+            Personal Portfolio Website
+          </h3>
+
+          <div class="mb-5">
+            <span class="inline-flex items-center gap-2 text-xs font-medium text-gold-700 bg-cream-200 px-3 py-1.5 rounded-lg border border-gold-300/50">
+              <i class="fa-solid fa-code"></i> Format: Responsive Developer Portfolio
+            </span>
+          </div>
+
+          <div class="space-y-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p>
+              <strong class="text-gold-700">Tech Stack:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Responsive UI Design.
+            </p>
+            <p>
+              <strong class="text-gold-700">Overview:</strong> Created a modern responsive personal portfolio to highlight technical projects, academic credentials, research awards, and developer contact pathways.
+            </p>
+            <p>
+              <strong class="text-gold-700">Implementation:</strong> Built custom glassmorphic cards, smooth section navigation, mobile-friendly layouts, and structured project showcases with clear calls to action.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-gold-300/40 flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Responsive UI</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Custom CSS</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">HTML5 & JS</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 4: Sakhi Shield (Placed Side-by-Side with Personal Portfolio Website) -->
+      <div class="gold-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-red-100 border border-red-300 text-red-700 text-xs font-bold uppercase tracking-wider">
+              Women Safety R&D
+            </span>
+            <span class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-solid fa-microchip text-gold-600"></i> Under Active Development
+            </span>
+          </div>
+
+          <h3 class="text-2xl font-bold font-serif-title text-charcoal-800 mb-2 leading-tight">
+            Sakhi Shield: Emergency Women Safety Platform
+          </h3>
+
+          <div class="mb-5">
+            <span class="inline-flex items-center gap-2 text-xs font-medium text-gold-700 bg-cream-200 px-3 py-1.5 rounded-lg border border-gold-300/50">
+              <i class="fa-solid fa-code-branch"></i> Status: Active R&D & System Architecture
+            </span>
+          </div>
+
+          <div class="space-y-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p>
+              <strong class="text-gold-700">Tech Stack:</strong> Node.js, MongoDB, Geolocation APIs, Real-Time Alerts, Authentication Modules.
+            </p>
+            <p>
+              <strong class="text-gold-700">Overview:</strong> An emergency response and personal safety system engineered for real-time distress assistance, live location streaming, and instant incident logging.
+            </p>
+            <p>
+              <strong class="text-gold-700">Implementation:</strong> Designing live location tracking workflows, secure user authentication, incident history timelines, and MongoDB database synchronization for rapid emergency dispatch.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-gold-300/40 flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Node.js</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">MongoDB</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Live Location</span>
+          <span class="px-2.5 py-1 rounded-md bg-gold-100 text-gold-800 text-[11px] font-medium border border-gold-200">Incident Logs</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Upcoming & R&D Section -->
+  <section id="rd-projects" class="py-16 bg-cream-200/50 border-y border-gold-300/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-serif-title uppercase text-gold-700 tracking-widest text-xs font-bold">Innovation Pipeline</span>
+        <h2 class="text-3xl font-extrabold font-serif-title text-charcoal-800 mt-1">Upcoming Projects & R&D</h2>
+      </div>
+
+      <div class="max-w-4xl mx-auto">
+        <!-- UPCOMING PROJECT: 3-Agent Incident & Compliance AI -->
+        <div class="dark-gold-card rounded-3xl p-6 sm:p-10 text-white flex flex-col justify-between relative overflow-hidden group">
+          <div class="absolute top-0 right-0 w-40 h-40 bg-gold-500/10 rounded-full blur-2xl group-hover:bg-gold-500/20 transition-all"></div>
+
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-bold uppercase tracking-wider">
+                3-Agent AI R&D
+              </span>
+              <span class="text-xs text-gray-400 flex items-center gap-1">
+                <i class="fa-solid fa-robot text-gold-400"></i> Multi-Agent Pipeline
+              </span>
+            </div>
+
+            <h3 class="text-2xl font-bold font-serif-title text-gold-200 mb-2 leading-tight">
+              AegisTrace AI: 3-Agent Incident Root-Cause & Policy Audit System
+            </h3>
+
+            <div class="mb-5">
+              <span class="inline-flex items-center gap-2 text-xs font-medium text-gold-400 bg-gold-950/60 px-3 py-1.5 rounded-lg border border-gold-700/50">
+                <i class="fa-solid fa-network-wired"></i> Architecture: Triage + Causal/Policy Investigator + Audit Reporter
+              </span>
+            </div>
+
+            <div class="space-y-3 text-xs sm:text-sm text-gray-300 leading-relaxed">
+              <p>
+                <strong class="text-gold-300">Tech Stack:</strong> Python, FastAPI, Hybrid GraphRAG (Graph + Vector Store), MCP Tools, Multi-Agent LLM Orchestration.
+              </p>
+              <p>
+                <strong class="text-gold-300">Overview:</strong> Autonomous multi-agent incident investigation and compliance verification pipeline designed to trace failure chains, validate policy rules, and generate actionable root-cause reports.
+              </p>
+              <p>
+                <strong class="text-gold-300">Implementation:</strong> Structuring a specialized three-agent workflow—an <em>Incident & Policy Triage Agent</em> for severity classification, a <em>Causal & Compliance Investigator Agent</em> using graph and vector retrieval, and a <em>Remediation & Audit Reporter Agent</em> for structured resolution steps.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-gold-500/20 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">3-Agent AI</span>
+            <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">Incident Analysis</span>
+            <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">GraphRAG</span>
+            <span class="px-2.5 py-1 rounded-md bg-gold-900/60 text-gold-300 text-[11px] font-medium border border-gold-800">MCP & FastAPI</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills & Awards Section -->
+  <section id="skills-awards" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="font-serif-title uppercase text-gold-700 tracking-widest text-xs font-bold">Qualifications</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-serif-title text-charcoal-800 mt-1">Skills & Certifications</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Skills Card -->
+      <div class="gold-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-gold-100 flex items-center justify-center text-gold-700 font-bold text-lg">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="text-xl font-bold font-serif-title text-charcoal-800">Technical & Soft Skills</h3>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <h4 class="text-xs font-bold text-gold-700 uppercase tracking-wider mb-2">Programming & Web</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">Java</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">C Language</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">HTML5 & CSS3</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">JavaScript</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">MySQL</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white border border-gold-300 text-xs font-semibold text-gray-800 shadow-sm">Python (Basics)</span>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-bold text-gold-700 uppercase tracking-wider mb-2">Professional & Soft Skills</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-lg bg-gold-50 border border-gold-200 text-xs font-semibold text-gold-900">Effective Communication</span>
+                <span class="px-3 py-1.5 rounded-lg bg-gold-50 border border-gold-200 text-xs font-semibold text-gold-900">Team Collaboration</span>
+                <span class="px-3 py-1.5 rounded-lg bg-gold-50 border border-gold-200 text-xs font-semibold text-gold-900">Problem-Solving Ability</span>
+                <span class="px-3 py-1.5 rounded-lg bg-gold-50 border border-gold-200 text-xs font-semibold text-gold-900">Leadership Skills</span>
+                <span class="px-3 py-1.5 rounded-lg bg-gold-50 border border-gold-200 text-xs font-semibold text-gold-900">Time Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-gold-200 text-xs text-gray-500">
+          Education: B.sc (Computer Science) | SSBT'S Arts, Commerce & Science College (CGPA: 7.2+)
+        </div>
+      </div>
+
+      <!-- Awards & Certifications Card -->
+      <div class="gold-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-gold-100 flex items-center justify-center text-gold-700 font-bold text-lg">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <h3 class="text-xl font-bold font-serif-title text-charcoal-800">Awards & Certifications</h3>
+          </div>
+
+          <div class="space-y-4">
+
+            <!-- Featured Award: Aavishkar -->
+            <div class="p-4 rounded-2xl bg-gradient-to-r from-gold-100 via-gold-50 to-white border border-gold-400 shadow-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-award text-gold-600 text-xl mt-1"></i>
+                <div>
+                  <h4 class="font-bold text-sm text-charcoal-800">Aavishkar Research Convention 2026</h4>
+                  <p class="text-xs text-gray-600 mt-1">
+                    Awarded <strong>Phase-1 Participation Certificate</strong> for presenting AI-driven research innovation (Satya Neet Fact-Verification Model).
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Other Certifications -->
+            <ul class="space-y-2.5 text-xs text-gray-700">
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-certificate text-gold-600"></i>
+                <span><strong>Generative AI & Data Analytics Certification</strong> – Applied AI workflows & data-driven analysis</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-certificate text-gold-600"></i>
+                <span><strong>Basics of Data Structures and Algorithms Certification</strong></span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-certificate text-gold-600"></i>
+                <span><strong>Technical Paper Presentation Certificate</strong> – Presented paper in academic event</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-certificate text-gold-600"></i>
+                <span><strong>Physics Quiz Certificate</strong> – College-level competition participant</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-certificate text-gold-600"></i>
+                <span><strong>Data Entry & Typing Certification</strong> – Online course completed</span>
+              </li>
